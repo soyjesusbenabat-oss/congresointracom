@@ -4,6 +4,7 @@
     <loc>https://congresointracom.com/</loc>
     <xhtml:link rel="alternate" hreflang="es" href="https://congresointracom.com/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://congresointracom.com/en/"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://congresointracom.com/pt/"/>
     <lastmod>2026-12-09</lastmod>
     <changefreq>weekly</changefreq>
     <priority>1.0</priority>
@@ -12,6 +13,16 @@
     <loc>https://congresointracom.com/en/</loc>
     <xhtml:link rel="alternate" hreflang="es" href="https://congresointracom.com/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://congresointracom.com/en/"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://congresointracom.com/pt/"/>
+    <lastmod>2026-12-09</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.9</priority>
+  </url>
+  <url>
+    <loc>https://congresointracom.com/pt/</loc>
+    <xhtml:link rel="alternate" hreflang="es" href="https://congresointracom.com/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://congresointracom.com/en/"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://congresointracom.com/pt/"/>
     <lastmod>2026-12-09</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.9</priority>
