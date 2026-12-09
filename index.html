@@ -139,6 +139,106 @@
 .langs a.on{background:var(--navy);color:#fff}
 .nav li a.past{border:1px dashed var(--rule);color:var(--navy-soft)}
 .nav li a.past:hover{background:var(--paper2)}
+
+/* ===== Más visual (dic. 2026) ===== */
+.hero2 .kicker{margin:0 0 0;display:flex;flex-direction:column;gap:8px;max-width:62ch}
+.hero2 .kicker b{font-family:"Plus Jakarta Sans",sans-serif;font-weight:800;font-size:clamp(20px,2vw,26px);letter-spacing:.14em;color:#fff}
+.hero2 .kicker span{font-size:clamp(13px,1.2vw,15.5px);line-height:1.45;color:#bcd3f0;font-weight:500}
+.hero2 h1{margin-top:26px;font-size:clamp(46px,7.6vw,120px)}
+.hero2 .eyebrow{margin-top:0}
+.vs{display:grid;grid-template-columns:minmax(0,1fr) auto minmax(0,1fr);gap:14px;align-items:stretch;margin-top:26px}
+.vs>div:not(.vs-x){border-radius:18px;padding:22px}
+.vs-a{background:#fff;border:1px solid var(--rule)}
+.vs-b{background:var(--navy);color:#fff}
+.vs .vk{display:block;font-size:11px;letter-spacing:.16em;text-transform:uppercase;font-weight:700;margin-bottom:12px;color:var(--navy-soft)}
+.vs-b .vk{color:var(--amber)}
+.vs ul{list-style:none;margin:0;padding:0;display:grid;gap:8px}
+.vs li{font-family:"Newsreader",serif;font-size:19px;line-height:1.2;display:flex;gap:10px;align-items:baseline}
+.vs-a li::before{content:"↗";color:var(--teal);font-family:"Plus Jakarta Sans";font-weight:700}
+.vs-b li::before{content:"↘";color:var(--amber);font-family:"Plus Jakarta Sans";font-weight:700}
+.vs-x{align-self:center;font-family:"Newsreader",serif;font-style:italic;font-size:22px;color:var(--navy-soft)}
+.ogrid{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:16px;margin-top:clamp(28px,4vw,44px)}
+.otile{border:1px solid var(--rule-d);border-radius:18px;background:rgba(255,255,255,.05);padding:24px;display:flex;flex-direction:column;gap:10px;transition:background .2s,transform .2s,border-color .2s;text-decoration:none}
+.otile:hover{background:rgba(255,255,255,.1);transform:translateY(-3px);border-color:rgba(245,180,0,.5)}
+.otile .ic{width:46px;height:46px;border-radius:14px;display:grid;place-items:center;background:rgba(92,184,204,.16);color:var(--teal)}
+.otile .ic svg{width:24px;height:24px;fill:none;stroke:currentColor;stroke-width:1.7;stroke-linecap:round;stroke-linejoin:round}
+.otile .n{font-family:"Newsreader",serif;font-style:italic;color:var(--teal);font-size:15px}
+.otile h3{font-family:"Newsreader",serif;font-weight:400;color:#fff;font-size:23px;line-height:1.1;margin:0}
+.otile p{margin:0;font-size:13.5px;line-height:1.5;color:var(--ink-soft)}
+.otile.stat{background:var(--amber);border-color:var(--amber);color:var(--navy-ink);justify-content:space-between}
+.otile.stat .big{font-family:"Newsreader",serif;font-size:84px;line-height:.85;font-weight:300}
+.otile.stat .t{font-family:"Newsreader",serif;font-size:24px}
+.otile.stat .go{font-size:13px;font-weight:700;letter-spacing:.04em}
+.otile.stat:hover{background:#ffc21f}
+.aneca .acards{margin-top:clamp(28px,4vw,44px)}
+/* Áreas desplegables */
+details.arow{display:block;padding:0}
+details.arow summary{list-style:none;cursor:pointer;display:grid;grid-template-columns:96px minmax(0,1fr) auto 34px;gap:clamp(14px,2.4vw,32px);align-items:center;padding:24px 0}
+details.arow summary::-webkit-details-marker{display:none}
+details.arow .kw{margin:0;justify-content:flex-end}
+details.arow .pl{width:34px;height:34px;border-radius:50%;border:1px solid var(--rule);display:grid;place-items:center;font-style:normal;color:var(--navy);font-size:18px;transition:transform .25s,background .2s}
+details.arow .pl::before{content:"+"}
+details.arow[open] .pl{transform:rotate(45deg);background:var(--amber);border-color:var(--amber)}
+details.arow summary:hover h3{color:var(--navy-soft)}
+details.arow>p{margin:0;padding:0 50px 26px calc(96px + clamp(14px,2.4vw,32px));font-size:15px;line-height:1.6;max-width:none;animation:drop .3s ease}
+@keyframes drop{from{opacity:0;transform:translateY(-6px)}}
+.hint{font-size:13px;color:var(--navy-soft);margin:0 0 14px;display:flex;gap:8px;align-items:center}
+/* Call for papers */
+.fcard .ic{width:44px;height:44px}
+.chips{display:flex;flex-wrap:wrap;gap:8px;margin-top:12px}
+.chips span{font-size:13px;font-weight:600;color:var(--navy);padding:7px 13px;border-radius:999px;background:var(--teal-soft)}
+.chips span:last-child{background:var(--amber);color:var(--navy-ink)}
+#participa .extra{align-items:flex-start}
+#participa .extra>div{flex:1;min-width:280px}
+/* Línea de tiempo */
+.dates{background:#fff}
+.tl2{border-radius:24px;background:var(--navy-deep);color:#fff;padding:clamp(24px,4vw,48px);position:relative;overflow:hidden}
+.tl2::before{content:"";position:absolute;inset:0;pointer-events:none;background:radial-gradient(70% 90% at 100% 0%,rgba(92,184,204,.22),transparent 60%)}
+.tl2>*{position:relative}
+.tl2-count{display:flex;align-items:baseline;gap:16px;flex-wrap:wrap;margin-bottom:clamp(28px,4vw,48px)}
+.tl2-count .n{font-family:"Newsreader",serif;font-size:clamp(64px,9vw,120px);line-height:.85;color:var(--amber);letter-spacing:-.03em;font-variant-numeric:tabular-nums}
+.tl2-count .t{font-family:"Newsreader",serif;font-size:clamp(20px,2.2vw,28px);color:#fff;max-width:28ch;line-height:1.2}
+.tl2-count .t small{display:block;font-family:"Plus Jakarta Sans",sans-serif;font-size:12px;letter-spacing:.16em;text-transform:uppercase;font-weight:700;color:#8fb3e0;margin-bottom:6px}
+.tl2-track{position:relative}
+.tl2-line{position:absolute;top:10px;left:calc(100%/14);right:calc(100%/14);height:3px;border-radius:3px;background:rgba(255,255,255,.15)}
+.tl2-fill{position:absolute;left:0;top:0;bottom:0;width:calc(var(--p,0)*1%);border-radius:3px;background:linear-gradient(90deg,var(--teal),var(--amber));transition:width 1.4s cubic-bezier(.2,.8,.2,1)}
+.tl2 ol{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(7,minmax(0,1fr))}
+.tl2 button{all:unset;cursor:pointer;display:flex;flex-direction:column;align-items:center;text-align:center;gap:8px;width:100%;box-sizing:border-box;padding:0 4px}
+.tl2 .dot{width:23px;height:23px;border-radius:50%;background:var(--navy-deep);border:3px solid rgba(255,255,255,.35);transition:transform .2s,background .2s,border-color .2s;box-sizing:border-box}
+.tl2 li.done .dot{background:var(--teal);border-color:var(--teal)}
+.tl2 li.next .dot{border-color:var(--amber);box-shadow:0 0 0 0 rgba(245,180,0,.6);animation:pulse 2s infinite}
+.tl2 li.sel .dot{background:var(--amber);border-color:var(--amber);transform:scale(1.25)}
+@keyframes pulse{70%{box-shadow:0 0 0 12px rgba(245,180,0,0)}100%{box-shadow:0 0 0 0 rgba(245,180,0,0)}}
+.tl2 .d{font-family:"Newsreader",serif;font-size:clamp(18px,1.7vw,23px);color:#fff;line-height:1}
+.tl2 .k{font-size:11px;letter-spacing:.12em;text-transform:uppercase;font-weight:700;color:#8fb3e0}
+.tl2 li.sel .k{color:var(--amber)}
+.tl2 button:focus-visible .dot{outline:2px solid #fff;outline-offset:3px}
+.tl2-card{margin-top:clamp(24px,3.5vw,40px);border-top:1px solid var(--rule-d);padding-top:22px;display:grid;grid-template-columns:minmax(0,.8fr) minmax(0,1.2fr) auto;gap:20px;align-items:center;min-height:86px}
+.tl2-card .w{font-size:12px;letter-spacing:.14em;text-transform:uppercase;font-weight:700;color:#8fb3e0}
+.tl2-card h3{font-family:"Newsreader",serif;font-weight:400;font-size:clamp(22px,2.2vw,28px);margin:6px 0 0;color:#fff}
+.tl2-card p{margin:0;font-size:14.5px;line-height:1.55;color:var(--ink-soft)}
+.tl2-card .badge2{font-size:12px;font-weight:700;padding:8px 13px;border-radius:999px;background:rgba(255,255,255,.1);color:#fff;white-space:nowrap}
+.tl2-card .badge2.soon{background:var(--amber);color:var(--navy-ink)}
+.tl2-card.swap{animation:drop .35s ease}
+@media (max-width:900px){
+.ogrid{grid-template-columns:repeat(2,minmax(0,1fr))}
+.vs{grid-template-columns:minmax(0,1fr)}.vs-x{justify-self:center}
+details.arow summary{grid-template-columns:52px minmax(0,1fr) 34px}
+details.arow .kw{grid-column:2;grid-row:2;justify-content:flex-start}
+details.arow .pl{grid-column:3;grid-row:1}
+details.arow>p{padding:0 0 22px 66px}
+.tl2 ol{grid-template-columns:minmax(0,1fr);gap:18px}
+.tl2 button{flex-direction:row;text-align:left;gap:14px;padding:0}
+.tl2-line{top:10px;bottom:10px;left:10px;right:auto;width:3px;height:auto}
+.tl2-fill{width:auto;right:0;bottom:auto;height:calc(var(--p,0)*1%);background:linear-gradient(180deg,var(--teal),var(--amber))}
+.tl2 .d{min-width:84px}
+.tl2-card{grid-template-columns:minmax(0,1fr)}
+}
+@media (max-width:560px){.ogrid{gap:10px}.otile{padding:16px;gap:7px}.otile .ic{width:38px;height:38px}.otile h3{font-size:18px}.otile p{font-size:12.5px}.otile.stat .big{font-size:60px}.otile.stat .t{font-size:19px}}
+/* Aparición al hacer scroll */
+.rv{opacity:0;transform:translateY(22px);transition:opacity .7s ease,transform .7s ease}
+.rv.in{opacity:1;transform:none}
+@media (prefers-reduced-motion:reduce){.rv{opacity:1;transform:none;transition:none}.tl2 li.next .dot{animation:none}.tl2-fill{transition:none}}
 @media (prefers-reduced-motion:reduce){.hero2 .currents path,.marquee .track{animation:none}}
 </style>
 </head>
@@ -171,7 +271,7 @@
 <section class="sec hero2" id="inicio">
 <svg class="currents" id="currents" viewBox="0 0 1440 820" preserveAspectRatio="xMidYMid slice" aria-hidden="true"></svg>
 <div class="wrap">
-<p class="eyebrow"><span class="dot"></span>VII Edición · Congreso Internacional · 2027</p>
+<p class="kicker"><b>INTRACOM 2027</b><span>Congreso Internacional de Investigación y Transferencia en Comunicación y Divulgación de las Ciencias</span></p>
 <h1>Comunicación y <em>contracorrientes</em></h1>
 <p class="sub">Pensamiento crítico, discurso público y futuros democráticos.</p>
 <div class="actions">
@@ -197,11 +297,9 @@
 </div>
 <div class="cols">
 <blockquote>«La pregunta no es solo cómo comunicar a contracorriente, sino cómo distinguir las contracorrientes que enriquecen la vida colectiva de las que debilitan las condiciones del diálogo democrático.»</blockquote>
-<div class="body">
-<p>Vivimos un tiempo de relatos enfrentados, conocimiento en disputa y profundas transformaciones en la forma en que las sociedades se comunican. Las plataformas digitales, la inteligencia artificial, la polarización política y los cambios en los ecosistemas mediáticos están redibujando la esfera pública e influyen en lo que resulta <strong>visible, creíble y legítimo</strong> en la vida democrática.</p>
-<p>INTRACOM 2027 propone el concepto de <strong>contracorrientes</strong> como marco para examinar la relación entre comunicación, pensamiento crítico y transformación social. Las contracorrientes surgen cuando personas, comunidades y tradiciones intelectuales cuestionan los relatos establecidos, desafían las formas dominantes de poder y articulan interpretaciones alternativas de la realidad. Pueden impulsar la renovación democrática, la justicia social, el progreso científico y la diversidad cultural.</p>
-<p>Pero no todo desafío a la corriente principal es una práctica crítica o emancipadora. El negacionismo climático, las narrativas conspirativas, los discursos racistas y sexistas, la desinformación organizada y los ataques a la ciencia muestran que oponerse al consenso también puede minar el conocimiento, la igualdad y la convivencia democrática. El congreso invita a reflexionar sobre la diferencia entre el <strong>disenso razonado</strong> y la <strong>distorsión estratégica de la realidad</strong>; entre la independencia intelectual y la irresponsabilidad epistémica; entre el desacuerdo legítimo y los discursos que niegan la dignidad o los derechos de los demás.</p>
-<p>En diálogo con la filosofía, la ciencia política, la sociología, la educación y los estudios culturales, INTRACOM 2027 quiere entender cómo las prácticas comunicativas pueden reforzar la dominación o abrir caminos de transformación democrática, con especial atención a lo que da sentido a la libertad de expresión: pluralismo, acceso a información fiable, autonomía intelectual, reconocimiento mutuo y protección del debate público abierto.</p>
+<div class="body"><p>Las plataformas digitales, la inteligencia artificial y la polarización están redibujando la esfera pública: lo que resulta <strong>visible, creíble y legítimo</strong>. INTRACOM 2027 usa la idea de <strong>contracorrientes</strong> para pensar la relación entre comunicación, pensamiento crítico y transformación social.</p>
+<p>Pero no todo desafío al consenso es emancipador. Por eso la pregunta es cómo distinguir unas contracorrientes de otras.</p>
+<div class="vs"><div class="vs-a"><span class="vk">Contracorrientes que enriquecen</span><ul><li>Disenso razonado</li><li>Renovación democrática</li><li>Justicia social</li><li>Progreso científico</li><li>Diversidad cultural</li></ul></div><div class="vs-x" aria-hidden="true">vs.</div><div class="vs-b"><span class="vk">Contracorrientes que debilitan</span><ul><li>Negacionismo climático</li><li>Narrativas conspirativas</li><li>Discursos racistas y sexistas</li><li>Desinformación organizada</li><li>Ataques a la ciencia</li></ul></div></div>
 </div>
 </div>
 </div>
@@ -211,23 +309,21 @@
 <div class="wrap">
 <div class="head">
 <div><span class="badge">Objetivos y enfoque</span><h2 class="h2">La comunicación como <em>punto de encuentro</em></h2></div>
-<p class="lede">El congreso concibe la comunicación como un lugar de encuentro entre las <strong>humanidades y las ciencias sociales</strong>. Acoge contribuciones teóricas, empíricas y aplicadas que investiguen las tensiones entre poder y resistencia, conocimiento y creencia, libertad y responsabilidad, diversidad y cohesión social.</p>
+<p class="lede">Un punto de encuentro entre las <strong>humanidades y las ciencias sociales</strong>, abierto a contribuciones teóricas, empíricas y aplicadas.</p>
+</div>
+<div class="ogrid">
+<article class="otile"><span class="ic"><svg viewBox="0 0 24 24"><path d="M3 11v2a1 1 0 0 0 1 1h2l5 4V6L6 10H4a1 1 0 0 0-1 1Z"/><path d="M15 9a4 4 0 0 1 0 6M18 6a8 8 0 0 1 0 12"/></svg></span><span class="n">i.</span><h3>Disenso y crítica</h3><p>La comunicación como espacio de crítica, disenso e innovación democrática.</p></article>
+<article class="otile"><span class="ic"><svg viewBox="0 0 24 24"><path d="M4 5h11v8H8l-4 3Z"/><path d="M15 9h5v8l-3-2h-6v-2"/></svg></span><span class="n">ii.</span><h3>Relatos en disputa</h3><p>Cómo nacen, circulan y se reciben los relatos dominantes y alternativos.</p></article>
+<article class="otile"><span class="ic"><svg viewBox="0 0 24 24"><path d="M10 14V5a2 2 0 0 1 4 0v9a4 4 0 1 1-4 0Z"/><path d="M12 9v7"/></svg></span><span class="n">iii.</span><h3>Ciencia y confianza</h3><p>Negacionismo climático, desinformación científica y confianza en el conocimiento.</p></article>
+<article class="otile"><span class="ic"><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="8"/><path d="M6.5 6.5l11 11"/></svg></span><span class="n">iv.</span><h3>Odio y sesgos</h3><p>Sesgos de género, racismo, xenofobia y normalización del discurso de odio.</p></article>
+<article class="otile"><span class="ic"><svg viewBox="0 0 24 24"><rect x="5" y="11" width="14" height="9" rx="2"/><path d="M8 11V7a4 4 0 0 1 7.5-2"/></svg></span><span class="n">v.</span><h3>Libertades</h3><p>Expresión, libertad académica, independencia de los medios y derechos.</p></article>
+<article class="otile"><span class="ic"><svg viewBox="0 0 24 24"><rect x="7" y="7" width="10" height="10" rx="1.5"/><path d="M10 3v4M14 3v4M10 17v4M14 17v4M3 10h4M3 14h4M17 10h4M17 14h4"/></svg></span><span class="n">vi.</span><h3>Algoritmos</h3><p>IA y plataformas en la atención pública y el poder comunicativo.</p></article>
+<article class="otile"><span class="ic"><svg viewBox="0 0 24 24"><circle cx="9" cy="12" r="5"/><circle cx="15" cy="12" r="5"/></svg></span><span class="n">vii.</span><h3>Diálogo y paz</h3><p>Prácticas que promueven diálogo, inclusión y resiliencia democrática.</p></article>
+<a class="otile stat" href="#areas"><span class="big">11</span><span class="t">áreas temáticas</span><span class="go">Explorarlas →</span></a>
 </div>
 <div class="acards">
 <article class="acard"><div class="top"><span class="b">Enfoque</span><span class="dt">Un encuentro interdisciplinar</span></div><h3>Varias tradiciones, ninguna posición impuesta</h3><p>El congreso parte de la teoría crítica, la filosofía de la comunicación, la democracia deliberativa, el pensamiento feminista, los estudios poscoloniales y la epistemología social. Busca el diálogo entre la reflexión normativa y la investigación empírica, sin presuponer una única posición teórica o ideológica.</p><div class="ft">Humanidades · Ciencias sociales</div></article>
 <article class="acard"><div class="top"><span class="b">Debate público</span><span class="dt">Preguntas abiertas</span></div><ul><li>¿Qué distingue el disenso crítico del negacionismo?</li><li>¿Cómo proteger el discurso polémico frente a la intimidación, la discriminación y la incitación al odio?</li><li>¿Quién decide la visibilidad y la credibilidad de los relatos públicos?</li><li>¿Cómo puede la comunicación ayudarnos a razonar juntos pese a desacuerdos profundos?</li></ul><div class="ft">Preguntas para el congreso</div></article>
-</div>
-<div class="adetail">
-<h3>Objetivos <em>del congreso</em></h3>
-<ul class="alist">
-<li><span class="i">i.</span><p><strong>Comunicación y disenso</strong>Examinar la comunicación como espacio de indagación crítica, disenso, resistencia e innovación democrática.</p></li>
-<li><span class="i">ii.</span><p><strong>Relatos dominantes y alternativos</strong>Investigar cómo se producen, circulan y reciben los relatos dominantes y alternativos en las sociedades contemporáneas.</p></li>
-<li><span class="i">iii.</span><p><strong>Negacionismo y confianza en la ciencia</strong>Analizar el negacionismo climático, la desinformación científica y la erosión de la confianza en las instituciones que producen conocimiento.</p></li>
-<li><span class="i">iv.</span><p><strong>Sesgos y discursos de odio</strong>Explorar los sesgos de género, el racismo, la xenofobia y la normalización del discurso de odio en el debate público y digital.</p></li>
-<li><span class="i">v.</span><p><strong>Libertades amenazadas</strong>Debatir las amenazas a la libertad de expresión, la libertad académica, la independencia de los medios y los derechos de personas y comunidades.</p></li>
-<li><span class="i">vi.</span><p><strong>Algoritmos y poder comunicativo</strong>Evaluar el papel de la inteligencia artificial, los algoritmos y las plataformas digitales en la atención pública y el poder comunicativo.</p></li>
-<li><span class="i">vii.</span><p><strong>Diálogo y resiliencia democrática</strong>Identificar prácticas comunicativas que promuevan el diálogo, la construcción de paz, la inclusión y la resiliencia democrática.</p></li>
-</ul>
 </div>
 </div>
 </section>
@@ -238,18 +334,19 @@
 <div><p class="eyebrow"><span class="dot"></span>Líneas de investigación</p><h2 class="h2">Áreas temáticas <em>para pensar a contracorriente</em></h2></div>
 <p class="lede">Once líneas para examinar cómo la comunicación puede reforzar la dominación o abrir caminos de transformación democrática.</p>
 </div>
+<p class="hint">Pulsa un área para ver su descripción.</p>
 <div class="alist2">
-<article class="arow"><span class="no">01</span><h3>Comunicación, pensamiento crítico y resistencia epistémica</h3><div><p>Teoría crítica y filosofía de la comunicación; autonomía intelectual; relatos dominantes y contrapúblicos; disenso; injusticia epistémica; alfabetización mediática e informacional; ética de la creencia y razonamiento público.</p><div class="kw"><span>Teoría crítica</span><span>Contrapúblicos</span><span>Injusticia epistémica</span></div></div></article>
-<article class="arow"><span class="no">02</span><h3>Democracia, poder y transformación de la esfera pública</h3><div><p>Comunicación política; retroceso democrático; populismo y polarización; propaganda; participación y democracia deliberativa; esferas públicas alternativas; confianza y legitimidad institucional.</p><div class="kw"><span>Polarización</span><span>Propaganda</span><span>Deliberación</span></div></div></article>
-<article class="arow"><span class="no">03</span><h3>Negacionismo climático, ciencia y comunicación ambiental</h3><div><p>Negacionismo y relatos dilatorios; consenso y debate científico legítimo; desinformación ambiental y <i>greenwashing</i>; comunicación de la incertidumbre; justicia climática; transiciones ecológicas y riesgos.</p><div class="kw"><span>Clima</span><span>Greenwashing</span><span>Confianza en la ciencia</span></div></div></article>
-<article class="arow"><span class="no">04</span><h3>Sesgos de género, desigualdades y contracorrientes feministas</h3><div><p>Estereotipos de género en el periodismo, la publicidad y el discurso político; interseccionalidad; representación y visibilidad; misoginia y acoso en línea; sesgos de género en la inteligencia artificial; prácticas mediáticas feministas y políticas de igualdad.</p><div class="kw"><span>Interseccionalidad</span><span>Acoso en línea</span><span>Sesgos en la IA</span><span>Igualdad</span></div></div></article>
-<article class="arow"><span class="no">05</span><h3>Discurso de odio, racismo y políticas de exclusión</h3><div><p>Relatos racistas y xenófobos; normalización del odio; migración y representación mediática; antisemitismo, odio antimusulmán y otros prejuicios; radicalización digital; contradiscurso y comunicación inclusiva.</p><div class="kw"><span>Migración</span><span>Radicalización</span><span>Contradiscurso</span></div></div></article>
-<article class="arow"><span class="no">06</span><h3>Libertad de expresión, pluralismo y derechos comunicativos</h3><div><p>Libertad de expresión, de prensa y académica; censura y autocensura; intimidación de periodistas e investigadores; moderación de plataformas; discurso polémico; tensiones entre libertad, dignidad e igualdad.</p><div class="kw"><span>Censura</span><span>Moderación</span><span>Libertad académica</span></div></div></article>
-<article class="arow"><span class="no">07</span><h3>Periodismo, medios alternativos y ética de la información</h3><div><p>Periodismo independiente y de investigación; medios alternativos y comunitarios; propiedad y pluralismo; rendición de cuentas; desinformación y verificación; cobertura de crisis; responsabilidad social de los medios.</p><div class="kw"><span>Verificación</span><span>Pluralismo</span><span>Medios comunitarios</span></div></div></article>
-<article class="arow"><span class="no">08</span><h3>Inteligencia artificial, algoritmos y contracorrientes digitales</h3><div><p>Poder algorítmico y gobernanza de plataformas; IA generativa y medios sintéticos; manipulación informativa; discriminación automatizada; vigilancia digital; soberanía tecnológica; autonomía cognitiva; transparencia y alternativas democráticas a las infraestructuras digitales dominantes.</p><div class="kw"><span>IA generativa</span><span>Plataformas</span><span>Vigilancia</span><span>Soberanía tecnológica</span></div></div></article>
-<article class="arow"><span class="no">09</span><h3>Movimientos sociales, resistencia cultural e imaginarios alternativos</h3><div><p>Activismo y acción colectiva; prácticas culturales contrahegemónicas; perspectivas decoloniales; voces minoritarias e indígenas; cultura visual, cine y arte como crítica; nuevos relatos de ciudadanía.</p><div class="kw"><span>Activismo</span><span>Decolonialidad</span><span>Arte y cine</span></div></div></article>
-<article class="arow"><span class="no">10</span><h3>Comunicación, conflicto y construcción de paz</h3><div><p>Diálogo entre diferencias; periodismo de paz; mediación y reconciliación; relatos de derechos humanos; memoria colectiva; comunicación intercultural; resistencia al extremismo violento.</p><div class="kw"><span>Periodismo de paz</span><span>Memoria</span><span>Derechos humanos</span></div></div></article>
-<article class="arow"><span class="no">11</span><h3>Educación, alfabetización mediática y ciudadanía democrática</h3><div><p>Educación mediática crítica; alfabetización digital y en IA; pedagogías del pensamiento crítico; competencias democráticas; formación de ciudadanía autónoma frente al prejuicio, la desinformación y la polarización.</p><div class="kw"><span>Alfabetización en IA</span><span>Pedagogía crítica</span><span>Ciudadanía</span></div></div></article>
+<details class="arow"><summary><span class="no">01</span><h3>Comunicación, pensamiento crítico y resistencia epistémica</h3><span class="kw"><span>Teoría crítica</span><span>Contrapúblicos</span><span>Injusticia epistémica</span></span><i class="pl" aria-hidden="true"></i></summary><p>Teoría crítica y filosofía de la comunicación; autonomía intelectual; relatos dominantes y contrapúblicos; disenso; injusticia epistémica; alfabetización mediática e informacional; ética de la creencia y razonamiento público.</p></details>
+<details class="arow"><summary><span class="no">02</span><h3>Democracia, poder y transformación de la esfera pública</h3><span class="kw"><span>Polarización</span><span>Propaganda</span><span>Deliberación</span></span><i class="pl" aria-hidden="true"></i></summary><p>Comunicación política; retroceso democrático; populismo y polarización; propaganda; participación y democracia deliberativa; esferas públicas alternativas; confianza y legitimidad institucional.</p></details>
+<details class="arow"><summary><span class="no">03</span><h3>Negacionismo climático, ciencia y comunicación ambiental</h3><span class="kw"><span>Clima</span><span>Greenwashing</span><span>Confianza en la ciencia</span></span><i class="pl" aria-hidden="true"></i></summary><p>Negacionismo y relatos dilatorios; consenso y debate científico legítimo; desinformación ambiental y <i>greenwashing</i>; comunicación de la incertidumbre; justicia climática; transiciones ecológicas y riesgos.</p></details>
+<details class="arow"><summary><span class="no">04</span><h3>Sesgos de género, desigualdades y contracorrientes feministas</h3><span class="kw"><span>Interseccionalidad</span><span>Acoso en línea</span><span>Sesgos en la IA</span><span>Igualdad</span></span><i class="pl" aria-hidden="true"></i></summary><p>Estereotipos de género en el periodismo, la publicidad y el discurso político; interseccionalidad; representación y visibilidad; misoginia y acoso en línea; sesgos de género en la inteligencia artificial; prácticas mediáticas feministas y políticas de igualdad.</p></details>
+<details class="arow"><summary><span class="no">05</span><h3>Discurso de odio, racismo y políticas de exclusión</h3><span class="kw"><span>Migración</span><span>Radicalización</span><span>Contradiscurso</span></span><i class="pl" aria-hidden="true"></i></summary><p>Relatos racistas y xenófobos; normalización del odio; migración y representación mediática; antisemitismo, odio antimusulmán y otros prejuicios; radicalización digital; contradiscurso y comunicación inclusiva.</p></details>
+<details class="arow"><summary><span class="no">06</span><h3>Libertad de expresión, pluralismo y derechos comunicativos</h3><span class="kw"><span>Censura</span><span>Moderación</span><span>Libertad académica</span></span><i class="pl" aria-hidden="true"></i></summary><p>Libertad de expresión, de prensa y académica; censura y autocensura; intimidación de periodistas e investigadores; moderación de plataformas; discurso polémico; tensiones entre libertad, dignidad e igualdad.</p></details>
+<details class="arow"><summary><span class="no">07</span><h3>Periodismo, medios alternativos y ética de la información</h3><span class="kw"><span>Verificación</span><span>Pluralismo</span><span>Medios comunitarios</span></span><i class="pl" aria-hidden="true"></i></summary><p>Periodismo independiente y de investigación; medios alternativos y comunitarios; propiedad y pluralismo; rendición de cuentas; desinformación y verificación; cobertura de crisis; responsabilidad social de los medios.</p></details>
+<details class="arow"><summary><span class="no">08</span><h3>Inteligencia artificial, algoritmos y contracorrientes digitales</h3><span class="kw"><span>IA generativa</span><span>Plataformas</span><span>Vigilancia</span><span>Soberanía tecnológica</span></span><i class="pl" aria-hidden="true"></i></summary><p>Poder algorítmico y gobernanza de plataformas; IA generativa y medios sintéticos; manipulación informativa; discriminación automatizada; vigilancia digital; soberanía tecnológica; autonomía cognitiva; transparencia y alternativas democráticas a las infraestructuras digitales dominantes.</p></details>
+<details class="arow"><summary><span class="no">09</span><h3>Movimientos sociales, resistencia cultural e imaginarios alternativos</h3><span class="kw"><span>Activismo</span><span>Decolonialidad</span><span>Arte y cine</span></span><i class="pl" aria-hidden="true"></i></summary><p>Activismo y acción colectiva; prácticas culturales contrahegemónicas; perspectivas decoloniales; voces minoritarias e indígenas; cultura visual, cine y arte como crítica; nuevos relatos de ciudadanía.</p></details>
+<details class="arow"><summary><span class="no">10</span><h3>Comunicación, conflicto y construcción de paz</h3><span class="kw"><span>Periodismo de paz</span><span>Memoria</span><span>Derechos humanos</span></span><i class="pl" aria-hidden="true"></i></summary><p>Diálogo entre diferencias; periodismo de paz; mediación y reconciliación; relatos de derechos humanos; memoria colectiva; comunicación intercultural; resistencia al extremismo violento.</p></details>
+<details class="arow"><summary><span class="no">11</span><h3>Educación, alfabetización mediática y ciudadanía democrática</h3><span class="kw"><span>Alfabetización en IA</span><span>Pedagogía crítica</span><span>Ciudadanía</span></span><i class="pl" aria-hidden="true"></i></summary><p>Educación mediática crítica; alfabetización digital y en IA; pedagogías del pensamiento crítico; competencias democráticas; formación de ciudadanía autónoma frente al prejuicio, la desinformación y la polarización.</p></details>
 </div>
 <div class="extra"><p><strong>¿Tu investigación cruza varias áreas?</strong> Las áreas son un marco abierto, no una clasificación cerrada. Las propuestas que conecten varias de ellas o planteen nuevos enfoques interdisciplinares son especialmente bienvenidas.</p><a class="btn" href="#participa">Cómo participar <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 12h14M13 6l6 6-6 6"></path></svg></a></div>
 </div>
@@ -259,30 +356,29 @@
 <div class="wrap">
 <div class="head">
 <div><p class="eyebrow"><span class="dot"></span>Call for papers</p><h2 class="h2">Presenta tu trabajo <em>en INTRACOM 2027</em></h2></div>
-<p class="lede">Invitamos a investigadores, docentes, doctorandos y profesionales a enviar contribuciones originales sobre comunicación y contracorrientes desde una mirada crítica e interdisciplinar: tanto sobre el potencial emancipador de los relatos alternativos como sobre los riesgos de los discursos manipuladores, excluyentes o antidemocráticos.</p>
+<p class="lede">Contribuciones originales sobre comunicación y contracorrientes, desde una mirada crítica e interdisciplinar.</p>
 </div>
 <div class="fmt four">
-<article class="fcard"><span class="n">i</span><h3>Comunicación científica</h3><p>Trabajos conceptuales y filosóficos, estudios empíricos, investigación comparada, estudios de caso y experiencias profesionales con fundamento crítico. La propuesta debe dejar clara su pregunta de investigación, su enfoque teórico o metodológico y sus principales resultados o argumentos.</p><p class="dl">Hasta el 15 de octubre de 2027</p></article>
-<article class="fcard"><span class="n">ii</span><h3>Novedad editorial</h3><p>Presentación de un libro o publicación reciente relacionada con la comunicación, el pensamiento crítico y las áreas del congreso.</p><p class="dl">Hasta el 15 de octubre de 2027</p></article>
-<article class="fcard"><span class="n">iii</span><h3>Póster científico</h3><p>Formato visual para presentar investigaciones en curso o resultados preliminares ante la comunidad académica.</p><p class="dl">Hasta el 15 de octubre de 2027</p></article>
-<article class="fcard"><span class="n">iv</span><h3>Simposio</h3><p>Grupos de investigación o colegas que trabajan sobre un mismo tema pueden proponer un simposio de hasta cinco personas, con inscripción bonificada: alrededor de un 20 % menos.</p><p class="dl">Hasta el 28 de febrero de 2027</p></article>
+<article class="fcard"><span class="n">i</span><h3>Comunicación científica</h3><p>Investigación original: teórica, empírica, comparada o estudios de caso.</p><p class="dl">Hasta el 15 de octubre de 2027</p></article>
+<article class="fcard"><span class="n">ii</span><h3>Novedad editorial</h3><p>Presenta un libro o una publicación reciente.</p><p class="dl">Hasta el 15 de octubre de 2027</p></article>
+<article class="fcard"><span class="n">iii</span><h3>Póster científico</h3><p>Investigación en curso o resultados preliminares, en formato visual.</p><p class="dl">Hasta el 15 de octubre de 2027</p></article>
+<article class="fcard"><span class="n">iv</span><h3>Simposio</h3><p>Hasta cinco colegas sobre un mismo tema, con alrededor de un 20 % de descuento.</p><p class="dl">Hasta el 28 de febrero de 2027</p></article>
 </div>
 <div class="extra">
-<p><strong>¿Quién puede participar?</strong> Personas que investigan o trabajan en comunicación, periodismo, filosofía, ciencia política, sociología, derecho, educación, estudios ambientales, de género, culturales, derechos humanos y disciplinas afines. Animamos especialmente a quienes empiezan su carrera investigadora y a las contribuciones de distintos contextos geográficos y culturales.</p>
+<div><p><strong>¿Quién puede participar?</strong></p><div class="chips"><span>Comunicación</span><span>Periodismo</span><span>Filosofía</span><span>Ciencia política</span><span>Sociología</span><span>Derecho</span><span>Educación</span><span>Estudios ambientales</span><span>Estudios de género</span><span>Estudios culturales</span><span>Derechos humanos</span><span>Jóvenes investigadores</span></div></div>
 <span class="btn soon" aria-disabled="true">Plataforma de envío · próximamente</span>
 </div>
-<div class="remind" style="background:var(--teal-soft)"><strong>Un espacio para el diálogo crítico.</strong>INTRACOM 2027 apuesta por un debate riguroso, respetuoso y abierto. Pedimos a quienes participen que escuchen otras perspectivas, fundamenten sus argumentos y respeten la dignidad de los demás: el desacuerdo democrático es una condición del pluralismo, no un obstáculo.</div>
-
-<div class="timeline eight" id="fechas">
-<div class="tl hl"><p class="d">28 feb.</p><p class="k">Propuestas de simposio</p><p class="y">2027</p></div>
-<div class="tl"><p class="d">15 sept.</p><p class="k">Fin de la inscripción temprana</p><p class="y">2027</p></div>
-<div class="tl"><p class="d">16 sept.</p><p class="k">Empieza la inscripción tardía</p><p class="y">2027</p></div>
-<div class="tl hl"><p class="d">15 oct.</p><p class="k">Propuestas de comunicación</p><p class="y">2027</p></div>
-<div class="tl"><p class="d">31 oct.</p><p class="k">Cierre de la inscripción</p><p class="y">2027</p></div>
-<div class="tl"><p class="d">10 nov.</p><p class="k">Programa definitivo</p><p class="y">2027</p></div>
-<div class="tl"><p class="d">30 nov.</p><p class="k">Jornada online</p><p class="y">2027</p></div>
-<div class="tl"><p class="d">1–3 dic.</p><p class="k">Jornadas presenciales · ULL</p><p class="y">2027</p></div>
 </div>
+</section>
+
+<section class="sec dates" id="fechas">
+<div class="wrap">
+<div class="head">
+<div><p class="eyebrow"><span class="dot"></span>Calendario</p><h2 class="h2">Fechas <em>clave</em></h2></div>
+<p class="lede">Pulsa cada fecha para ver qué ocurre y cuánto falta.</p>
+</div>
+<div class="tl2" id="tl2"><div class="tl2-count"><span class="n">—</span><span class="t"></span></div><div class="tl2-track"><div class="tl2-line"><div class="tl2-fill"></div></div><ol><li><button type="button" aria-pressed="false"><span class="dot"></span><span class="d">28 feb.</span><span class="k">Simposios</span></button></li><li><button type="button" aria-pressed="false"><span class="dot"></span><span class="d">15 sept.</span><span class="k">Tarifa temprana</span></button></li><li><button type="button" aria-pressed="false"><span class="dot"></span><span class="d">15 oct.</span><span class="k">Comunicaciones</span></button></li><li><button type="button" aria-pressed="false"><span class="dot"></span><span class="d">31 oct.</span><span class="k">Inscripción</span></button></li><li><button type="button" aria-pressed="false"><span class="dot"></span><span class="d">10 nov.</span><span class="k">Programa</span></button></li><li><button type="button" aria-pressed="false"><span class="dot"></span><span class="d">30 nov.</span><span class="k">Online</span></button></li><li><button type="button" aria-pressed="false"><span class="dot"></span><span class="d">1–3 dic.</span><span class="k">Presencial</span></button></li></ol></div><div class="tl2-card" aria-live="polite"></div></div>
+<script type="application/json" id="tl2-data">{"l": {"left": "Próxima fecha", "days": "días", "day": "día", "until": "para", "today": "¡Es hoy!", "past": "Ya pasó", "inN": "Dentro de {n} días", "in1": "Mañana", "done": "El congreso ha terminado. ¡Gracias por participar!"}, "steps": [["2027-02-28", "28 feb.", "Simposios", "28 de febrero de 2027", "Propuestas de simposio", "Grupos de hasta cinco personas sobre un mismo tema, con alrededor de un 20 % de descuento en la inscripción."], ["2027-09-15", "15 sept.", "Tarifa temprana", "15 de septiembre de 2027", "Fin de la inscripción temprana", "Último día para pagar con las tarifas más bajas. Desde el 16 de septiembre, la inscripción cuesta un 50 % más."], ["2027-10-15", "15 oct.", "Comunicaciones", "15 de octubre de 2027", "Propuestas de comunicación", "Último día para enviar comunicaciones, pósteres y novedades editoriales."], ["2027-10-31", "31 oct.", "Inscripción", "31 de octubre de 2027", "Cierre de la inscripción", "Último día para pagar la inscripción. Tras la aceptación hay 15 días naturales para hacerlo."], ["2027-11-10", "10 nov.", "Programa", "10 de noviembre de 2027", "Programa definitivo", "Publicamos el programa completo con horarios y salas."], ["2027-11-30", "30 nov.", "Online", "30 de noviembre de 2027", "Jornada online", "Sesiones virtuales para quienes participan a distancia."], ["2027-12-01", "1–3 dic.", "Presencial", "1, 2 y 3 de diciembre de 2027", "Jornadas presenciales", "Tres días en la Universidad de La Laguna, Tenerife."]]}</script>
 </div>
 </section>
 
@@ -407,6 +503,42 @@ links.forEach(function(a){a.addEventListener('click',function(){document.getElem
 var secs=links.map(function(a){return document.querySelector(a.getAttribute('href'))});
 function spy(){var y=window.scrollY+120,cur=-1;secs.forEach(function(s,i){if(s&&s.getBoundingClientRect().top+window.scrollY<=y)cur=i});links.forEach(function(a,i){a.classList.toggle('on',i===cur)})}
 window.addEventListener('scroll',spy,{passive:true});spy();
+})();
+</script>
+<script>
+/* Fechas clave: progreso hasta hoy, cuenta atrás y ficha de cada fecha */
+(function(){
+var box=document.getElementById('tl2');if(!box)return;
+var S=JSON.parse(document.getElementById('tl2-data').textContent),L=S.l,st=S.steps;
+var DAY=864e5,now=new Date();now=new Date(now.getFullYear(),now.getMonth(),now.getDate());
+var ds=st.map(function(s){var p=s[0].split('-');return new Date(+p[0],p[1]-1,+p[2])});
+var lis=[].slice.call(box.querySelectorAll('li'));
+var next=ds.findIndex(function(d){return d>=now});
+// progreso: tramos iguales entre fechas
+var p;if(next===-1)p=100;else if(next===0)p=0;else{var f=(now-ds[next-1])/(ds[next]-ds[next-1]);p=((next-1)+f)/(ds.length-1)*100}
+setTimeout(function(){box.style.setProperty('--p',p.toFixed(1))},250);
+lis.forEach(function(li,i){if(ds[i]<now)li.classList.add('done');if(i===next)li.classList.add('next')});
+var n=box.querySelector('.tl2-count .n'),t=box.querySelector('.tl2-count .t');
+if(next===-1){n.textContent='✓';t.innerHTML=L.done}
+else{var dd=Math.round((ds[next]-now)/DAY);
+ if(dd===0){n.textContent='0';t.innerHTML='<small>'+st[next][4]+'</small>'+L.today}
+ else{var c=0,go=function(){c=Math.min(dd,c+Math.ceil(dd/40));n.textContent=c;if(c<dd)requestAnimationFrame(go)};
+  t.innerHTML='<small>'+(L.left?L.left+' ':'')+'</small>'+(dd===1?L.day:L.days)+' '+L.until+' «'+st[next][4]+'»';
+  var io=new IntersectionObserver(function(e){if(e[0].isIntersecting){go();io.disconnect()}});io.observe(n);n.textContent='0'}}
+var card=box.querySelector('.tl2-card');
+function sel(i){lis.forEach(function(li,j){li.classList.toggle('sel',i===j);li.querySelector('button').setAttribute('aria-pressed',i===j)});
+ var dd=Math.round((ds[i]-now)/DAY),b=dd<0?L.past:dd===0?L.today:dd===1?L.in1:L.inN.replace('{n}',dd);
+ card.innerHTML='<div><span class="w">'+st[i][3]+'</span><h3>'+st[i][4]+'</h3></div><p>'+st[i][5]+'</p><span class="badge2'+(dd>=0?' soon':'')+'">'+b+'</span>';
+ card.classList.remove('swap');void card.offsetWidth;card.classList.add('swap')}
+lis.forEach(function(li,i){var b=li.querySelector('button');b.addEventListener('click',function(){sel(i)});b.addEventListener('mouseenter',function(){sel(i)})});
+sel(next===-1?ds.length-1:next);
+})();
+/* Aparición suave al hacer scroll */
+(function(){
+if(!('IntersectionObserver' in window))return;
+var els=[].slice.call(document.querySelectorAll('.sec .head,.vs,.otile,.acard,details.arow,.fcard,.tcard,.pcard,.tl2,.extbox,.sede .panel'));
+var io=new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting){e.target.classList.add('in');io.unobserve(e.target)}})},{rootMargin:'0px 0px -8% 0px'});
+els.forEach(function(el,i){if(el.getBoundingClientRect().top<innerHeight)return;el.classList.add('rv');el.style.transitionDelay=((i%4)*70)+'ms';io.observe(el)});
 })();
 </script>
 <script src="/legal.js" defer></script>
