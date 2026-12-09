@@ -15,8 +15,8 @@
       "nombre": "Congreso Intracom 2026",
       "title": "VI Congreso Intracom 2026 · Democracia contra algoritmo · Tenerife",
       "desc": "Democracia contra algoritmo: calidad informativa para la defensa de los derechos fundamentales. Universidad de La Laguna, Tenerife, 2–4 de diciembre de 2026.",
-      "url": "https://congresointracom.com/",
-      "imagen": "https://congresointracom.com/og.png"
+      "url": "https://congresointracom.com/2026/",
+      "imagen": "https://congresointracom.com/2026/og.png"
   };
 
   function meta(sel, crear) {

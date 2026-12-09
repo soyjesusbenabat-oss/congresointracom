@@ -1,10 +1,13 @@
 # congresointracom.com
 
-Web del VI Congreso Internacional Intracom (Universidad de La Laguna, 2 a 4 de diciembre de 2026).
+Web del Congreso Internacional INTRACOM (Universidad de La Laguna, Tenerife).
 
-Sitio estático de una sola página, diseñado en Claude Design. `index.html` lleva el diseño y los
-textos; `assets/` guarda las fotos del comité y las imágenes, traídas del WordPress anterior para
-no depender de él.
-
-Los botones de inscripción llevan al área privada del congreso en
-`conferences.portalintracom.com`, y los enlaces legales, a las páginas legales de esa plataforma.
+- `/` y `/en/`: VII edición, INTRACOM 2027 · Comunicación y contracorrientes (online el 30 de
+  noviembre; presencial el 1, 2 y 3 de diciembre de 2027). HTML normal: `index.html`,
+  `en/index.html`, `styles.css`, `fonts/`, `img/` y `assets/`. Se edita a mano.
+- `/2026/`: VI edición, «Democracia contra algoritmo». Diseño de Claude Design en formato
+  empaquetado (el HTML se monta con JavaScript y lleva `seo.js`). Lleva arriba un aviso que enlaza
+  con la edición 2027.
+- En la raíz, compartidos: `legal/`, `legal.js`, `cookies.js` (generados por scripts/webs-legales
+  de la plataforma), favicons y `programa.pdf` (el programa de 2026, enlazado desde el QR del
+  cartel de la sede; no moverlo).
