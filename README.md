@@ -11,3 +11,5 @@ Web del Congreso Internacional INTRACOM (Universidad de La Laguna, Tenerife).
 - En la raíz, compartidos: `legal/`, `legal.js`, `cookies.js` (generados por scripts/webs-legales
   de la plataforma), favicons y `programa.pdf` (el programa de 2026, enlazado desde el QR del
   cartel de la sede; no moverlo).
+- `/simposios/`: convocatoria de simposios en PDF (ES, EN y PT). Los PDF y la sección `#simposios` de las
+  tres portadas se generan con `datos-trabajo/simposios-2027/gen.mjs` de la plataforma.
